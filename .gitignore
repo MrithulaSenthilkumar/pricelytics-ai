@@ -1,0 +1,20 @@
+# Secrets - NEVER upload these
+.streamlit/secrets.toml
+.env
+*.env
+
+# Raw Dunnhumby files (large + licensed) - download them from the source instead
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+data/processed/weekly_product_store.csv

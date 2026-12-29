@@ -1,0 +1,29 @@
+
+Loading transaction data...
+
+1. DATASET SUMMARY
+----------------------------------------
+Total transaction records: 2595732
+
+2. DUPLICATE ANALYSIS
+----------------------------------------
+Exact duplicate rows: 0
+
+3. QUANTITY ANALYSIS
+----------------------------------------
+Zero quantity: 14466
+Negative quantity: 0
+Quantity above 100: 23136
+
+4. SALES ANALYSIS
+----------------------------------------
+Zero sales: 18850
+Negative sales: 0
+
+5. DISCOUNT ANALYSIS
+----------------------------------------
+Positive retail discounts: 36
+
+============================================================
+       DATA VALIDATION COMPLETED
+============================================================

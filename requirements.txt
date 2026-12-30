@@ -1,9 +1,5 @@
-
-Requirements
- · TXT
 streamlit
 numpy
 pandas
 matplotlib
 google-genai
- 

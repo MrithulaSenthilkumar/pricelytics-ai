@@ -2,19 +2,6 @@
 
 🔗 Live demo: https://pricelytics-ai-14.streamlit.app
 
-## Screenshots
-
-### Home
-![Home page](screenshots/home.png)
-
-### Price Optimization
-![Price optimization results](screenshots/optimization.png)
-
-### DML Analysis
-![DML analysis](screenshots/dml-analysis.png)
-
-### PriceBot (Gemini chatbot)
-![Chatbot](screenshots/chatbot.png)
 
 **Causal machine learning for pricing decisions.** Pricelytics AI estimates how a change in price really affects demand (price elasticity) using Double Machine Learning, then simulates pricing scenarios and recommends a profit-maximizing price. A Gemini-powered chatbot explains the results in plain language.
 
@@ -76,6 +63,20 @@ The analysis uses the **Dunnhumby "The Complete Journey"** retail dataset (histo
 ├── requirements.txt        # App dependencies
 └── data/processed/         # Processed modelling data
 ```
+
+## Screenshots
+
+### Home
+![Home page](screenshots/home.png)
+
+### Price Optimization
+![Price optimization results](screenshots/optimization.png)
+
+### DML Analysis
+![DML analysis](screenshots/dml-analysis.png)
+
+### PriceBot (Gemini chatbot)
+![Chatbot](screenshots/chatbot.png)
 
 ## Run it locally
 

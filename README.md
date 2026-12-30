@@ -1,5 +1,7 @@
 # Pricelytics AI
 
+🔗 Live demo: https://pricelytics-ai-14.streamlit.app
+
 **Causal machine learning for pricing decisions.** Pricelytics AI estimates how a change in price really affects demand (price elasticity) using Double Machine Learning, then simulates pricing scenarios and recommends a profit-maximizing price. A Gemini-powered chatbot explains the results in plain language.
 
 <!-- Add a screenshot of the Home page here -->
